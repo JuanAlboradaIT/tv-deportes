@@ -18,12 +18,6 @@
   "highlight": false
  },
  {
-  "iso": "2026-11-28T18:00:00Z",
-  "name": "Clasif.",
-  "comp": "Qatar GP",
-  "highlight": true
- },
- {
   "iso": "2026-11-28T19:45Z",
   "name": "Paris Saint-Germain vs Lorient",
   "comp": "Ligue 1",
@@ -52,12 +46,6 @@
   "name": "Deportivo vs Barcelona",
   "comp": "La Liga",
   "highlight": false
- },
- {
-  "iso": "2026-11-29T16:00:00Z",
-  "name": "Carrera",
-  "comp": "Qatar GP",
-  "highlight": true
  },
  {
   "iso": "2026-11-29T16:30Z",
@@ -117,6 +105,18 @@
   "iso": "2026-12-05T12:30Z",
   "name": "Chelsea vs Liverpool",
   "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-05T15:00Z",
+  "name": "Manchester United vs Coventry City",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-05T20:00Z",
+  "name": "Barcelona vs Celta Vigo",
+  "comp": "La Liga",
   "highlight": false
  }
 ]
