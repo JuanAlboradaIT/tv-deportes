@@ -18,12 +18,6 @@
   "highlight": false
  },
  {
-  "iso": "2026-11-29T16:00:00Z",
-  "name": "Carrera",
-  "comp": "Qatar GP",
-  "highlight": true
- },
- {
   "iso": "2026-11-29T16:30Z",
   "name": "Arsenal vs Manchester City",
   "comp": "Premier League",
@@ -84,12 +78,6 @@
   "highlight": false
  },
  {
-  "iso": "2026-12-05T14:00:00Z",
-  "name": "Clasif.",
-  "comp": "Abu Dhabi GP",
-  "highlight": true
- },
- {
   "iso": "2026-12-05T15:00Z",
   "name": "Manchester United vs Coventry City",
   "comp": "Premier League",
@@ -108,15 +96,27 @@
   "highlight": false
  },
  {
-  "iso": "2026-12-06T13:00:00Z",
-  "name": "Carrera",
-  "comp": "Abu Dhabi GP",
-  "highlight": true
- },
- {
   "iso": "2026-12-06T15:15Z",
   "name": "Athletic Club vs Real Madrid",
   "comp": "La Liga",
   "highlight": true
+ },
+ {
+  "iso": "2026-12-06T15:15Z",
+  "name": "Castellón vs Almería",
+  "comp": "Segunda División",
+  "highlight": true
+ },
+ {
+  "iso": "2026-12-06T16:30Z",
+  "name": "Tottenham Hotspur vs Arsenal",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-06T20:00Z",
+  "name": "Atlético Madrid vs Real Betis",
+  "comp": "La Liga",
+  "highlight": false
  }
 ]
