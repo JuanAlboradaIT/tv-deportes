@@ -1,29 +1,5 @@
 [
  {
-  "iso": "2026-11-29T12:00Z",
-  "name": "Everton vs Liverpool",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-11-29T13:00:00Z",
-  "name": "Carrera",
-  "comp": "MotoGP · GP Valencia",
-  "highlight": true
- },
- {
-  "iso": "2026-11-29T15:15Z",
-  "name": "Deportivo vs Barcelona",
-  "comp": "La Liga",
-  "highlight": false
- },
- {
-  "iso": "2026-11-29T16:30Z",
-  "name": "Arsenal vs Manchester City",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
   "iso": "2026-11-29T20:00Z",
   "name": "Almería vs Sporting Gijón",
   "comp": "Segunda División",
@@ -78,6 +54,12 @@
   "highlight": false
  },
  {
+  "iso": "2026-12-05T14:00:00Z",
+  "name": "Clasif.",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
+ },
+ {
   "iso": "2026-12-05T15:00Z",
   "name": "Manchester United vs Coventry City",
   "comp": "Premier League",
@@ -94,6 +76,12 @@
   "name": "Brentford vs Manchester City",
   "comp": "Premier League",
   "highlight": false
+ },
+ {
+  "iso": "2026-12-06T13:00:00Z",
+  "name": "Carrera",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
  },
  {
   "iso": "2026-12-06T15:15Z",
@@ -117,6 +105,18 @@
   "iso": "2026-12-06T20:00Z",
   "name": "Atlético Madrid vs Real Betis",
   "comp": "La Liga",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T17:45Z",
+  "name": "Viking FK vs Feyenoord Rotterdam",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T17:45Z",
+  "name": "Villarreal vs Sabah FK",
+  "comp": "Champions League",
   "highlight": false
  }
 ]
