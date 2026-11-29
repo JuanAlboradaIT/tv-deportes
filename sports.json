@@ -1,35 +1,5 @@
 [
  {
-  "iso": "2026-11-28T14:00:00Z",
-  "name": "Sprint",
-  "comp": "MotoGP · GP Valencia",
-  "highlight": true
- },
- {
-  "iso": "2026-11-28T15:00Z",
-  "name": "Manchester United vs Brentford",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-11-28T17:30Z",
-  "name": "Elche vs Atlético Madrid",
-  "comp": "La Liga",
-  "highlight": false
- },
- {
-  "iso": "2026-11-28T19:45Z",
-  "name": "Paris Saint-Germain vs Lorient",
-  "comp": "Ligue 1",
-  "highlight": false
- },
- {
-  "iso": "2026-11-28T20:00Z",
-  "name": "Real Madrid vs Alavés",
-  "comp": "La Liga",
-  "highlight": true
- },
- {
   "iso": "2026-11-29T12:00Z",
   "name": "Everton vs Liverpool",
   "comp": "Premier League",
@@ -46,6 +16,12 @@
   "name": "Deportivo vs Barcelona",
   "comp": "La Liga",
   "highlight": false
+ },
+ {
+  "iso": "2026-11-29T16:00:00Z",
+  "name": "Carrera",
+  "comp": "Qatar GP",
+  "highlight": true
  },
  {
   "iso": "2026-11-29T16:30Z",
@@ -108,6 +84,12 @@
   "highlight": false
  },
  {
+  "iso": "2026-12-05T14:00:00Z",
+  "name": "Clasif.",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
+ },
+ {
   "iso": "2026-12-05T15:00Z",
   "name": "Manchester United vs Coventry City",
   "comp": "Premier League",
@@ -118,5 +100,23 @@
   "name": "Barcelona vs Celta Vigo",
   "comp": "La Liga",
   "highlight": false
+ },
+ {
+  "iso": "2026-12-05T20:00Z",
+  "name": "Brentford vs Manchester City",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-06T13:00:00Z",
+  "name": "Carrera",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
+ },
+ {
+  "iso": "2026-12-06T15:15Z",
+  "name": "Athletic Club vs Real Madrid",
+  "comp": "La Liga",
+  "highlight": true
  }
 ]
