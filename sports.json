@@ -48,12 +48,6 @@
   "highlight": false
  },
  {
-  "iso": "2026-12-05T14:00:00Z",
-  "name": "Clasif.",
-  "comp": "Abu Dhabi GP",
-  "highlight": true
- },
- {
   "iso": "2026-12-05T15:00Z",
   "name": "Manchester United vs Coventry City",
   "comp": "Premier League",
@@ -70,12 +64,6 @@
   "name": "Brentford vs Manchester City",
   "comp": "Premier League",
   "highlight": false
- },
- {
-  "iso": "2026-12-06T13:00:00Z",
-  "name": "Carrera",
-  "comp": "Abu Dhabi GP",
-  "highlight": true
  },
  {
   "iso": "2026-12-06T15:15Z",
@@ -116,6 +104,18 @@
  {
   "iso": "2026-12-08T20:00Z",
   "name": "AEK Athens vs Galatasaray",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "AS Roma vs Sporting CP",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "Aston Villa vs Paris Saint-Germain",
   "comp": "Champions League",
   "highlight": false
  }
