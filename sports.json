@@ -1,41 +1,5 @@
 [
  {
-  "iso": "2026-12-02T18:00Z",
-  "name": "Real Sociedad vs Real Madrid",
-  "comp": "La Liga",
-  "highlight": true
- },
- {
-  "iso": "2026-12-02T19:30Z",
-  "name": "Liverpool vs Sunderland",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-02T19:30Z",
-  "name": "Manchester City vs Leeds United",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-02T20:15Z",
-  "name": "Brentford vs Arsenal",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-02T20:15Z",
-  "name": "Newcastle United vs Manchester United",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-02T20:30Z",
-  "name": "Barcelona vs Atlético Madrid",
-  "comp": "La Liga",
-  "highlight": false
- },
- {
   "iso": "2026-12-04T19:45Z",
   "name": "Toulouse vs Paris Saint-Germain",
   "comp": "Ligue 1",
@@ -46,6 +10,12 @@
   "name": "Chelsea vs Liverpool",
   "comp": "Premier League",
   "highlight": false
+ },
+ {
+  "iso": "2026-12-05T14:00:00Z",
+  "name": "Clasif.",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
  },
  {
   "iso": "2026-12-05T15:00Z",
@@ -64,6 +34,12 @@
   "name": "Brentford vs Manchester City",
   "comp": "Premier League",
   "highlight": false
+ },
+ {
+  "iso": "2026-12-06T13:00:00Z",
+  "name": "Carrera",
+  "comp": "Abu Dhabi GP",
+  "highlight": true
  },
  {
   "iso": "2026-12-06T15:15Z",
@@ -116,6 +92,30 @@
  {
   "iso": "2026-12-08T20:00Z",
   "name": "Aston Villa vs Paris Saint-Germain",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "Barcelona vs Manchester City",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "Bayern Munich vs Slavia Prague",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "Manchester United vs RB Leipzig",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-08T20:00Z",
+  "name": "Napoli vs Club Brugge",
   "comp": "Champions League",
   "highlight": false
  }
