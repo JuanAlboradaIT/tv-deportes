@@ -1,23 +1,5 @@
 [
  {
-  "iso": "2026-12-05T16:35Z",
-  "name": "Manchester United vs Coventry City",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-05T20:00Z",
-  "name": "Barcelona vs Celta Vigo",
-  "comp": "La Liga",
-  "highlight": false
- },
- {
-  "iso": "2026-12-05T20:00Z",
-  "name": "Brentford vs Manchester City",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
   "iso": "2026-12-06T15:15Z",
   "name": "Athletic Club vs Real Madrid",
   "comp": "La Liga",
@@ -116,6 +98,24 @@
  {
   "iso": "2026-12-09T20:00Z",
   "name": "Borussia Dortmund vs Internazionale",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-09T20:00Z",
+  "name": "LASK Linz vs Fenerbahce",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-09T20:00Z",
+  "name": "Lens vs Bodo/Glimt",
+  "comp": "Champions League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-09T20:00Z",
+  "name": "Liverpool vs FC Porto",
   "comp": "Champions League",
   "highlight": false
  }
