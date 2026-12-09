@@ -1,47 +1,5 @@
 [
  {
-  "iso": "2026-12-08T20:00Z",
-  "name": "AEK Athens vs Galatasaray",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "AS Roma vs Sporting CP",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "Aston Villa vs Paris Saint-Germain",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "Barcelona vs Manchester City",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "Bayern Munich vs Slavia Prague",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "Manchester United vs RB Leipzig",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-08T20:00Z",
-  "name": "Napoli vs Club Brugge",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
   "iso": "2026-12-09T17:45Z",
   "name": "Real Betis vs Como",
   "comp": "Champions League",
@@ -117,6 +75,48 @@
   "iso": "2026-12-12T17:30Z",
   "name": "Málaga vs Barcelona",
   "comp": "La Liga",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-12T17:30Z",
+  "name": "Manchester City vs Chelsea",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-13T13:00Z",
+  "name": "Atlético Madrid vs Valencia",
+  "comp": "La Liga",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-13T14:00Z",
+  "name": "Arsenal vs AFC Bournemouth",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-13T19:00Z",
+  "name": "Crystal Palace vs Manchester United",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-13T20:00Z",
+  "name": "Real Madrid vs Osasuna",
+  "comp": "La Liga",
+  "highlight": true
+ },
+ {
+  "iso": "2026-12-19T15:00Z",
+  "name": "Manchester City vs Hull City",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-19T17:30Z",
+  "name": "Liverpool vs Tottenham Hotspur",
+  "comp": "Premier League",
   "highlight": false
  }
 ]
