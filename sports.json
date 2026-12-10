@@ -1,59 +1,5 @@
 [
  {
-  "iso": "2026-12-09T17:45Z",
-  "name": "Real Betis vs Como",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T17:45Z",
-  "name": "Slovan Bratislava vs Shakhtar Donetsk",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "Arsenal vs Real Madrid",
-  "comp": "Champions League",
-  "highlight": true
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "Borussia Dortmund vs Internazionale",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "LASK Linz vs Fenerbahce",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "Lens vs Bodo/Glimt",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "Liverpool vs FC Porto",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "PSV Eindhoven vs Atlético Madrid",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-09T20:00Z",
-  "name": "VfB Stuttgart vs Lille",
-  "comp": "Champions League",
-  "highlight": false
- },
- {
   "iso": "2026-12-11T19:30Z",
   "name": "Almería vs Albacete",
   "comp": "Segunda División",
@@ -116,6 +62,60 @@
  {
   "iso": "2026-12-19T17:30Z",
   "name": "Liverpool vs Tottenham Hotspur",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-19T20:00Z",
+  "name": "Barcelona vs Real Sociedad",
+  "comp": "La Liga",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-19T20:00Z",
+  "name": "Almería vs Real Valladolid",
+  "comp": "Segunda División",
+  "highlight": true
+ },
+ {
+  "iso": "2026-12-20T15:15Z",
+  "name": "Celta Vigo vs Atlético Madrid",
+  "comp": "La Liga",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-20T16:30Z",
+  "name": "Arsenal vs Manchester United",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-20T20:00Z",
+  "name": "Deportivo vs Real Madrid",
+  "comp": "La Liga",
+  "highlight": true
+ },
+ {
+  "iso": "2026-12-26T17:30Z",
+  "name": "Hull City vs Liverpool",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-26T20:00Z",
+  "name": "Newcastle United vs Manchester City",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-27T16:30Z",
+  "name": "Manchester United vs Nottingham Forest",
+  "comp": "Premier League",
+  "highlight": false
+ },
+ {
+  "iso": "2026-12-27T19:00Z",
+  "name": "Crystal Palace vs Arsenal",
   "comp": "Premier League",
   "highlight": false
  }
