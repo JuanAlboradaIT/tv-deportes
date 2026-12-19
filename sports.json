@@ -1,17 +1,5 @@
 [
  {
-  "iso": "2026-12-19T15:00Z",
-  "name": "Manchester City vs Hull City",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
-  "iso": "2026-12-19T17:30Z",
-  "name": "Liverpool vs Tottenham Hotspur",
-  "comp": "Premier League",
-  "highlight": false
- },
- {
   "iso": "2026-12-19T20:00Z",
   "name": "Barcelona vs Real Sociedad",
   "comp": "La Liga",
@@ -118,5 +106,17 @@
   "name": "Espanyol vs Barcelona",
   "comp": "La Liga",
   "highlight": false
+ },
+ {
+  "iso": "2027-01-02T20:00Z",
+  "name": "Granada vs Almería",
+  "comp": "Segunda División",
+  "highlight": true
+ },
+ {
+  "iso": "2027-01-03T15:15Z",
+  "name": "Real Madrid vs Getafe",
+  "comp": "La Liga",
+  "highlight": true
  }
 ]
